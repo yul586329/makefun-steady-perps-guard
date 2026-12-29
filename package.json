@@ -1,0 +1,16 @@
+{
+  "description": "MPPM(gamma=10)-first BTC/ETH/SOL perpetuals trend bot for make.fun predicted-perps-week-01 on predicted.gg",
+  "engines": {
+    "node": ">=22.6"
+  },
+  "license": "MIT",
+  "name": "steady-perps-mppm-bot",
+  "scripts": {
+    "live": "node main.ts --live",
+    "once": "node main.ts --once",
+    "selftest": "node main.ts --selftest",
+    "start": "node main.ts"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
